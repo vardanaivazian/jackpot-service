@@ -1,0 +1,78 @@
+############################
+# Maven / Build
+############################
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+############################
+# Java
+############################
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+
+############################
+# IntelliJ / JetBrains
+############################
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+############################
+# macOS
+############################
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear on external disk
+.Spotlight-V100
+.Trashes
+
+############################
+# Logs
+############################
+logs/
+*.log
+*.log.*
+log/
+logfile.log
+
+############################
+# Spring Boot
+############################
+*.pid
+*.run
+
+############################
+# H2 / Local DB Files (if you ever use file-mode)
+############################
+*.db
+*.mv.db
+*.h2.db
+
+############################
+# Other
+############################
+*.swp
+*.swo
+*.orig
+*~
+
+############################
+# Node / Web (if you ever add UI)
+############################
+node_modules/
+dist/
+build/
